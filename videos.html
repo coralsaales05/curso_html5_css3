@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Curso de HTML5 y CSS3 - Vídeos</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="reproductor.css">
+  <!--[if lt IE 9]>
+  <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+  <![endif]-->
+</head>
+<body>
+  <div id="page">
+
+    <header>
+      <h1><img src="imgs/logo.png" alt="Logo HTML5, CSS3 y JS">Curso de HTML5 y CSS3</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html">
+            <span><img src="imgs/book.png" alt=""></span>
+            Contenidos
+          </a>
+        </li>
+        <li>
+          <a href="videos.html">
+            <span><img src="imgs/film.png" alt=""></span>
+            Vídeos
+          </a>
+          <ul>
+            <li><a href="videos.html">Vídeo 1</a></li>
+            <li><a href="videos.html">Vídeo 2</a></li>
+            <li><a href="videos.html">Vídeo 3</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#">
+            <span><img src="imgs/mail.png" alt=""></span>
+            Contacto
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <main>
+      <div id="reproductor">
+        <video id="medio" width="720" height="400">
+          <source src="recursos/media/trailer.mp4">
+          <source src="recursos/media/trailer.ogg">
+        </video>
+        <div id="barra">
+          <div id="progreso"></div>
+        </div>
+      </div>
+      <nav>
+        <input type="button" id="reiniciar" value="reiniciar">
+        <input type="button" id="retrasar" value="&laquo;">
+        <input type="button" id="play" value="&#9658;">
+        <input type="button" id="adelantar" value="&raquo;">
+        <input type="button" id="silenciar" value="silenciar">
+        <label>Volumen</label>
+        <input type="button" id="menosVolumen" value="-">
+        <input type="button" id="masVolumen" value="+">
+      </nav>
+    </main>
+
+    <footer>
+      <small>Alejandro Amat Reina &copy; 2014. Curso de HTML5 y CSS3.</small><br>
+      <address>Impartido para: <a href="#">CEFIRE - Específico de Formación Profesional</a></address>
+    </footer>
+
+  </div>
+
+  <script src="reproductor.js"></script>
+</body>
+</html>

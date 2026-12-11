@@ -1,0 +1,82 @@
+main {
+  display: block;
+  overflow: hidden;
+  padding: 10px;
+}
+
+#reproductor {
+  float: left;
+  width: 580px;
+  margin: 15px 10px;
+  padding: 5px;
+  background: #999999;
+  border: 1px solid #666666;
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -o-border-radius: 5px;
+  border-radius: 5px;
+}
+
+#reproductor video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+main nav {
+  float: left;
+  margin: 10px auto;
+  width: 100px;
+  background: none;
+  height: auto;
+  border: none;
+}
+
+main nav label {
+  margin: 10px;
+  display: block;
+  font-size: 12px;
+}
+
+input[type="button"] {
+  width: 80px;
+  margin: 10px;
+  display: block;
+  background: -webkit-linear-gradient(top, #f06529, #e34c26);
+  background: -moz-linear-gradient(top, #f06529, #e34c26);
+  background: -o-linear-gradient(top, #f06529, #e34c26);
+  background: linear-gradient(to bottom, #f06529, #e34c26);
+  border: 1px solid rgb(180, 80, 121);
+  -moz-border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -o-border-radius: 5px;
+  border-radius: 5px;
+  padding: .4em;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+input[type="button"]:hover {
+  background: -webkit-linear-gradient(top, #ff6529, #f34c26);
+  background: -moz-linear-gradient(top, #ff6529, #f34c26);
+  background: -o-linear-gradient(top, #ff6529, #f34c26);
+  background: linear-gradient(to bottom, #ff6529, #f34c26);
+}
+
+#barra {
+  width: 100%;
+  margin: 8px 0 2px;
+  height: 16px;
+  padding: 2px;
+  border: 1px solid #CCCCCC;
+  background: #EEEEEE;
+  position: relative;
+}
+
+#progreso {
+  position: absolute;
+  width: 0px;
+  height: 16px;
+  background: rgba(0, 0, 150, .2);
+}
