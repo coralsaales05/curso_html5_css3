@@ -25,7 +25,6 @@ body {
   box-shadow: 10px 10px 10px gray;
 }
 
-/* Ejercicio 1: logo dentro de h1 con posicionamiento relativo/absoluto */
 #page > header {
   background: linear-gradient(to bottom, #017089, #27AADE);
   height: 62px;
@@ -53,7 +52,6 @@ body {
   height: 32px;
 }
 
-/* Ejercicio 3 y 4: navegación y menú desplegable en Vídeos */
 #page > nav {
   background: linear-gradient(to bottom, rgb(213, 186, 50), rgb(255, 218, 62));
   height: 95px;
@@ -110,7 +108,6 @@ body {
   vertical-align: middle;
 }
 
-/* Submenú desplegable */
 #page > nav li ul {
   position: absolute;
   z-index: 20;
@@ -176,7 +173,6 @@ body {
   display: block;
 }
 
-/* Ejercicio 2: chinchetas y rotación de artículos */
 main {
   background-color: #fff;
   padding: 24px;
